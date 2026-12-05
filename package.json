@@ -1,7 +1,8 @@
 {
   "name": "portfolio",
-  "version": "1.0.0",
-  "description": "Modern Portfolio Website",
+  "version": "2.0.0",
+  "private": true,
+  "description": "Портфолио Shahrom Sharipov: backend-разработчик на C# и .NET из Душанбе.",
   "type": "module",
   "scripts": {
     "dev": "vite",
@@ -9,12 +10,11 @@
     "preview": "vite preview"
   },
   "dependencies": {
-    "react": "^18.2.0",
-    "react-dom": "^18.2.0",
-    "react-icons": "^4.11.0"
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1"
   },
   "devDependencies": {
-    "@vitejs/plugin-react": "^4.2.1",
+    "@vitejs/plugin-react": "^4.3.4",
     "vite": "^7.3.1"
   }
 }
